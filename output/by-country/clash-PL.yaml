@@ -5,18 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
@@ -24,6 +17,19 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 144.31.4.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: pl2.nfnpx.online
+  client-fingerprint: ''
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: 150.251.113.34
   port: 443
@@ -38,39 +44,39 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 153.56.231.249
+  server: 51.83.225.123
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: dc56f0g.pl6.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   tls: true
   reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  servername: b1fca7g.pl11.hopnode.icu
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  servername: dc56f0g.pl6.hopnode.icu
   client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: 9de69a52a650
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: 2t19P7BWJYGjA-e6JWJre37YC4REvxuS
-  sni: static.24ip.me
-  skip-cert-verify: false
+    grpc-service-name: f285e2f0f29d
 - name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: e60764t.pl2.safetunn.shop
+  server: 82.118.22.161
   port: 443
   udp: true
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
-    short-id: e28362d4f89cc20d
-  servername: e60764t.pl2.safetunn.shop
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
