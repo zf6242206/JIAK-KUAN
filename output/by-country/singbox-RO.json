@@ -6,12 +6,12 @@
     {
       "type": "hysteria2",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - xiaohe",
-      "server": "185.156.44.99",
+      "server": "72.5.43.195",
       "server_port": 443,
-      "password": "gf1:gfhysteria2024",
+      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
       "tls": {
         "enabled": true,
-        "server_name": "www.amazon.com",
+        "server_name": "buch-3.turbo-tunnel.com",
         "insecure": true
       }
     },
